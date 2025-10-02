@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* 超連結 */
+a{
+    text-decoration:none;
+    color: blue;
+    font-size: 20px;
+}
+a:hover{
+    text-decoration:underline;
+    background-color: darkorange;
+    color: red;
+}
+header{
+    background-color: orange ;
+    padding: 20px 0;
+}
+
+/* 內文 */
+main{
+    margin: 20px 100px;
+}
+ul{
+    margin-left: 50px;
+}
+
+/* 版權申明 */
+hr{
+    width: 90vw;
+}
+footer{
+    margin: 50px 0;
+}
